@@ -288,7 +288,7 @@ host:
   `GROQ_MODEL` in `.env` to a currently supported model.
 
 ## Documentation 
-https://ap.wps.com/cms/docs/d/cbCaecSLlyxqLWSg?platform=pc&refer=copylink
+https://drive.google.com/file/d/1b1GzfQzmFX7gMFvmOY5bfIShS0BXzUlA/view?usp=drive_link
 
 ## live project link 
 https://my-project-news-simplify.onrender.com/
