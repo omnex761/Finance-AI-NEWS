@@ -289,3 +289,6 @@ host:
 
 ## Documentation 
 https://ap.wps.com/cms/docs/d/cbCaecSLlyxqLWSg?platform=pc&refer=copylink
+
+## live project link 
+https://my-project-news-simplify.onrender.com/
